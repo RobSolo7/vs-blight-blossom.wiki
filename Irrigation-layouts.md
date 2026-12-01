@@ -4,9 +4,9 @@ Which way to water a 10x10 field? These numbers come from a simulation of 4 seas
 
 ### Rotate, and you beat vanilla
 
-- Temperate: Spelt > Turnip > Rye > Soybean: **1.33x vanilla** (never moved: 0.82x)
-- Warm and dry: Spelt > Sunflower > Amaranth > Peanut: **1.48x vanilla** (never moved: 0.99x)
-- Hot and humid: Rice > Peanut > Cassava > Pineapple: **1.25x vanilla** (never moved: 0.93x)
+- Temperate: Spelt → Turnip → Rye → Soybean: **1.33x vanilla** (never moved: 0.82x)
+- Warm and dry: Spelt → Sunflower → Amaranth → Peanut: **1.48x vanilla** (never moved: 0.99x)
+- Hot and humid: Rice → Peanut → Cassava → Pineapple: **1.25x vanilla** (never moved: 0.93x)
 
 Split the field into four quarters and move each crop on one step every time you replant.
 
