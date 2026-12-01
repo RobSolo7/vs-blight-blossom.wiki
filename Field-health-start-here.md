@@ -52,5 +52,3 @@ See also: [[Growing well|Growing-well]] · [[How disease spreads|How-disease-spr
 - [[Cassava mosaic|Cassava-mosaic]]
 - [[Heart rot|Heart-rot]]
 - [[Damping-off|Damping-off]]
-
-*Blight & Blossom is made with AI (Claude), directed by RobSolo7.*
