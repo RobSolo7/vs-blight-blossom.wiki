@@ -10,7 +10,7 @@
 ### Conditions
 
 - 10 to 24°C
-- soil moisture above 50%
+- damp weather above 60% (wet regions and rainy spells; watering doesn't count)
 
 ### Spreads
 
@@ -31,9 +31,10 @@ Doesn't stay in the soil
 ### How to stop it
 
 1. Spread potato and tomato beds apart; it travels several blocks.
-2. Harvest early if it appears.
-3. Doesn't stay in the soil, so the next season starts clean.
+2. Watch the weather, not the soil: rainy spells and wet regions bring it, and watering doesn't.
+3. Harvest early if it appears.
+4. It doesn't stay in the soil here. In real life it survives the winter in infected tubers, which is why seed potatoes are checked.
 
-*Caused by Phytophthora infestans, behind the Irish potato famine of the 1840s.*
+*Caused by Phytophthora infestans, behind the Irish potato famine of the 1840s. Farmers forecast it from the weather: warm, very humid spells.*
 
 [[Field health: start here|Field-health-start-here]]

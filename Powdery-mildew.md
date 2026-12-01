@@ -9,7 +9,7 @@
 ### Conditions
 
 - 20 to 32°C
-- soil moisture below 60%
+- damp weather below 60% (dry spells)
 
 ### Spreads
 
@@ -29,8 +29,9 @@ Doesn't stay in the soil
 
 ### How to stop it
 
-1. Keep the soil reasonably moist.
-2. Leave space between plants.
+1. Leave space between plants and plant in the sun, so air moves through the leaves.
+2. It's worst in dry, warm spells; rain washes it back.
+3. Watering the soil doesn't help: it lives on the leaves.
 
 *Several fungi cause powdery mildew; unlike most moulds it prefers dry leaves.*
 

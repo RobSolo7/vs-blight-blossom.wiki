@@ -14,28 +14,28 @@ Crops can catch diseases. Each disease attacks one or a few plant families, flar
 
 **Trace**: infected but no symptoms yet; only shows in the soil line
 
-**Light**: first symptoms: the plant starts to yellow and gives off a few spores
+**Light**: first symptoms: the plant starts to change colour
 
-**Heavy**: clearly sick and brown-tinged, with more spores; harvest already shrinking
+**Heavy**: clearly sick; harvest already shrinking
 
-**Dying**: withered brown and thick with spores; about to die (lethal diseases) or yielding very little
+**Dying**: withered; about to die (lethal diseases) or yielding very little
 
 ### Looking after your fields
 
-1. **Diagnose.** Watch for yellowing crops and drifting spores; the spore colour hints at the disease. Look at a crop for its name and severity; the soil line shows what's left in the ground.
+1. **Diagnose.** Watch for crops changing colour. Drifting spores mean a leaf disease that travels through the air; their colour hints at which. Root and soil diseases give off nothing: the plant's look is the only sign. Tiny white flies mean a virus carried by insects. Look at a crop for its name and severity; the soil line shows what's left in the ground. The first time you spot each disease, a message links to its page.
 2. **Contain.** Pull up sick plants early, before they die and seed the soil. Stop overwatering. Break up beds of the same family.
 3. **Clean the soil.** Rotate to another family and wait, lime it (see below), or dig the farmland out and start fresh soil.
 4. **Prevent.** Rotate families, mix crops, keep sensitive crops out of waterlogged soil, don't over-fertilise.
 
 ### Crushed lime
 
-Right-click farmland with crushed lime to raise its pH by 0.5 (up to 8.0). At pH 7.2 and above, clubroot struggles to infect and clears from the soil faster. Lime washes out over the years. Above pH 7.5, phosphorus-hungry crops grow more slowly.
+Right-click farmland with crushed lime to raise its pH by 0.5 (up to 8.0). At pH 7.2 and above, clubroot struggles to infect (lime stops its spores infecting but doesn't kill them, so the soil stays infected as long). Lime isn't always good: take-all and pineapple heart rot are worse on limed soil. Lime washes out over the years. Above pH 7.5, phosphorus-hungry crops grow more slowly.
 
 ### Digging out soil
 
 Breaking farmland destroys it and anything in it. That cures the block, but you lose its fertility, and the blocks around it are probably infected too.
 
-See also: [[How disease spreads|How-disease-spreads]] · [[Wet soil and waterlogging|Wet-soil-and-waterlogging]] · [[Rotation chart|Rotation-chart]] · [[Crop families|Crop-families]] · [[Seed strains|Seed-strains]]
+See also: [[Growing well|Growing-well]] · [[How disease spreads|How-disease-spreads]] · [[Wet soil and waterlogging|Wet-soil-and-waterlogging]] · [[Rotation chart|Rotation-chart]] · [[Crop families|Crop-families]] · [[Seed strains|Seed-strains]]
 
 ### Diseases
 

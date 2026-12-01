@@ -33,9 +33,9 @@ Many years (about 5)
 
 ### How to stop it
 
-1. Lime the soil to pH 7.2 or higher: infection drops sharply and the soil clears twice as fast.
+1. Lime the soil to pH 7.2 or higher: infection drops sharply. Lime stops the spores infecting; it doesn't kill them, so the soil stays infected for as long.
 2. Keep brassicas off infected ground for several years.
-3. Avoid waterlogged soil.
+3. Avoid waterlogged soil: the spores swim to the roots through soil water.
 
 *Caused by Plasmodiophora brassicae. Its resting spores can survive in soil for up to 20 years.*
 

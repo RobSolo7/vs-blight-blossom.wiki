@@ -10,11 +10,13 @@
 - Corn (low)
 - Maize (low)
 - Sugarcane (low)
+- Not affected: oat
 
 ### Conditions
 
 - 5 to 28°C
 - soil moisture above 30%
+- 1.5x worse on limed soil (pH 7+)
 
 ### Spreads
 
@@ -37,8 +39,10 @@ About 7 months (one season)
 ### How to stop it
 
 1. Break the grain run: one season of any non-grass crop or fallow clears most of it.
-2. Rye resists the damage but still feeds the disease, so rye then spelt is a trap.
+2. Oats are immune: they make a grain break crop that starves it.
+3. Don't lime grain land you don't need to: above pH 7 take-all is 1.5x more likely.
+4. Rye resists the damage but still feeds the disease, so rye then spelt is a trap.
 
-*Caused by the fungus Gaeumannomyces tritici. Farmers have used break crops against it for centuries.*
+*Caused by the fungus Gaeumannomyces tritici. Oats are a non-host, and liming makes it worse: both are standard advice to wheat growers.*
 
 [[Field health: start here|Field-health-start-here]]

@@ -36,11 +36,11 @@ Diseases: White mold, Damping-off
 
 **Flax**: flax, linseed
 
-Diseases: Fusarium wilt, Damping-off
+Diseases: Fusarium wilt, White mold, Damping-off
 
 **Amaranths**: amaranth, beet, beetroot, chard, spinach, quinoa
 
-Diseases: Damping-off
+Diseases: White mold, Damping-off
 
 **Spurges**: cassava, manioc, yuca
 

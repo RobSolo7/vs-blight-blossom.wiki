@@ -10,6 +10,8 @@
 ### Conditions
 
 - 20 to 30°C
+- damp weather above 50% (wet regions and rainy spells; watering doesn't count)
+- 50% less likely in flooded ([[waterlogged|Wet-soil-and-waterlogging]]) soil
 - 3x worse when nitrogen is above 75%
 
 ### Spreads
@@ -31,8 +33,10 @@ Doesn't stay in the soil
 ### How to stop it
 
 1. Don't over-fertilise: soil nitrogen above 75% triples the risk.
-2. Spread rice paddies apart.
+2. It needs wet leaves: long rainy spells bring it.
+3. Keep paddies flooded: waterlogged soil halves the risk.
+4. Plant and harvest a paddy all at once, and spread paddies apart.
 
-*Caused by Magnaporthe oryzae. Excess nitrogen is a well-known trigger.*
+*Caused by Magnaporthe oryzae. Excess nitrogen is a well-known trigger, and it's worst in upland rice that isn't flooded.*
 
 [[Field health: start here|Field-health-start-here]]

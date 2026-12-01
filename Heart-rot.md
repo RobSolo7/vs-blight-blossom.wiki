@@ -10,6 +10,7 @@
 
 - 15 to 40°C
 - soil moisture above 90%
+- 2x worse on limed soil (pH 6.5+)
 
 ### Spreads
 
@@ -32,7 +33,8 @@ About 1 year
 ### How to stop it
 
 1. Only a problem above about 90% soil moisture: give pineapples well-drained ground.
+2. Don't lime pineapple beds: above pH 6.5 heart rot is twice as likely. Pineapples like acid soil.
 
-*Caused by Phytophthora water moulds in poorly drained soil.*
+*Caused by Phytophthora water moulds in poorly drained soil. Growers keep pineapple soil acidic (pH 4.5 to 5.5) partly to hold it back.*
 
 [[Field health: start here|Field-health-start-here]]

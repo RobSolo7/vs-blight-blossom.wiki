@@ -13,6 +13,7 @@
 ### Spreads
 
 - Through the air, up to 4 blocks
+- By insects (whitefly) feeding on sick plants, then healthy ones
 
 ### Lasts in soil
 
@@ -20,7 +21,7 @@ Doesn't stay in the soil
 
 ### Symptoms
 
-**Light**: yellow-green mottled leaves.
+**Light**: yellow-green mottled leaves; tiny white flies around the plant.
 
 **Heavy**: twisted, shrunken leaves.
 
@@ -28,10 +29,10 @@ Doesn't stay in the soil
 
 ### How to stop it
 
-1. Pull infected plants early.
+1. Pull infected plants early: the whiteflies carry it from sick plants to healthy ones.
 2. Spread cassava plots apart.
 3. Doesn't stay in the soil.
 
-*Spread by the whitefly Bemisia tabaci and by planting cuttings from infected plants.*
+*A virus spread by the whitefly Bemisia tabaci, and by planting cuttings from infected plants. Viruses make no spores.*
 
 [[Field health: start here|Field-health-start-here]]

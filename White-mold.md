@@ -10,7 +10,9 @@
 - Brassicas (medium): cabbage, turnip, kale, broccoli, cauliflower, brussels…
 - Nightshades (medium): potato, tomato, tomatillo, bellpepper, pepper, chili…
 - Cucurbits (medium): pumpkin, squash, zucchini, courgette, cucumber, melon…
+- Flax (low): flax, linseed…
 - Licorice (low)
+- Amaranths (low): amaranth, beet, beetroot, chard, spinach, quinoa…
 
 ### Conditions
 
@@ -39,9 +41,9 @@ Many years (about 3)
 ### How to stop it
 
 1. Don't overwater, especially when crops are flowering.
-2. Rotating between two susceptible families won't help: use grains, alliums or amaranth as breaks.
-3. Leave space between plants.
+2. Rotating between two susceptible families won't help: grains and alliums are the breaks, as grasses and onions can't catch it.
+3. Leave space between plants so leaves dry out.
 
-*Caused by Sclerotinia sclerotiorum, recorded on over 400 plant species.*
+*Caused by Sclerotinia sclerotiorum, recorded on over 400 plant species. Its spores are shot into the air from tiny mushrooms on the soil surface.*
 
 [[Field health: start here|Field-health-start-here]]

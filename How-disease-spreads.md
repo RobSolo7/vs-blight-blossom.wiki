@@ -18,10 +18,10 @@ A small background chance, like spores blowing in. Even a clean, well-rotated fi
 
 ### What makes it worse or better
 
-- **Weather:** each disease only starts within its temperature and soil-moisture range (see its page). Out of season it can't start, and sick plants worsen more slowly, though they never recover on their own.
+- **Weather:** each disease only starts within its temperature and moisture range (see its page). Root and stem diseases answer to how wet the soil is; leaf diseases (late blight, rust, rice blast, powdery mildew) answer to damp weather instead: the region's rainfall and recent rain. Watering doesn't bring them, and drainage won't stop them. Out of season a disease can't start, and sick plants worsen more slowly, though they never recover on their own.
 - **[[Waterlogged soil|Wet-soil-and-waterlogging]]:** root rots, clubroot and white mold spread much faster.
 - **Too much nitrogen:** lush growth above 75% nitrogen makes rice blast far worse.
-- **Lime:** raising pH holds back clubroot and Fusarium wilt.
+- **Lime:** raising pH holds back clubroot and Fusarium wilt, but makes take-all and pineapple heart rot worse.
 - **[[Seed strains|Seed-strains]]:** rare resistant seed lowers the odds.
 
 ### Once a plant is sick
@@ -30,7 +30,7 @@ It carries one disease, which gets worse each time the plant grows. It doesn't h
 
 ### What doesn't spread disease
 
-Seeds (seed from a sick plant is clean), tools, your hands and animals. Fresh farmland made from new soil starts clean.
+Seeds (seed from a sick plant is clean here, though in real life some diseases do travel in seed, tubers and cuttings), tools, your hands and animals. Fresh farmland made from new soil starts clean.
 
 ### Reach and soil, disease by disease
 

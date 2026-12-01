@@ -10,6 +10,8 @@
 - [[Seed strains|Seed-strains]]
 - [[How disease spreads|How-disease-spreads]]
 - [[Wet soil and waterlogging|Wet-soil-and-waterlogging]]
+- [[Growing well|Growing-well]]
+- [[Irrigation layouts|Irrigation-layouts]]
 
 **Diseases**
 

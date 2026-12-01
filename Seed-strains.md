@@ -23,7 +23,8 @@ Now and then a wild crop patch carries better seed. Strains are only found by ex
 
 A strain plant harvested fully grown drops 2 strain seeds, with a 50% chance of one more. Starting from one seed, that's about 1 → 2 → 6 → 16 → 39 seeds over four harvests.
 
-- Keep strain plants healthy. A plant that ever reached Heavy severity drops plain seed: the strain is lost from that plant.
+- **Cross-pollinating crops need isolating.** Rye, maize, cabbage, turnip, pumpkin, sunflower, onion, carrot, parsnip and beet are pollinated by wind or insects. If plain plants of the same crop grow within 3 blocks, some of a strain plant's seed comes out plain: the more plain neighbours, the more likely. Grow them in a block of their own. Self-pollinating crops (spelt, rice, flax, soybean, peanut, bell pepper, amaranth) and crops grown from cuttings (cassava, pineapple) always breed true.
+- Disease doesn't change a plant's genes: seed from a sick strain plant still carries the strain. But keep them healthy anyway, since dead plants give no seed.
 - Give a new strain your best, cleanest soil, away from crops of the same family, and save every seed until you have a full bed.
 - Looking at a planted strain crop shows its strain in the info panel.
 
@@ -31,7 +32,8 @@ A strain plant harvested fully grown drops 2 strain seeds, with a 50% chance of 
 
 Strains lower the odds; they don't stop disease. Infected soil, wet weather and sick neighbours can still get through.
 
-- **Strain fatigue:** if more than 64 plants of the same strain grow in one area (about 3x3 chunks), each harvest has a 10% chance the local disease adapts. The strain then loses its protection in that area for 2 years, and the info panel says "worn out here".
+- **Strain fatigue** (Resistant and Heirloom only): their protection rests on a single gene, which a disease can evolve its way around. If more than 64 plants of the same strain grow in one area (about 3x3 chunks), each harvest has a 10% chance the local disease adapts. The strain then loses its protection in that area for 2 years, and the info panel says "worn out here".
+- Hardy strains resist in many small ways at once, so diseases can't adapt to them: they never wear out. That's true of real crops too: broad resistance lasts, single-gene resistance tends to break down.
 - Rotation and mixed planting are still your main defence. Use strains as an extra layer, and spread them across more than one field.
 
 See also: [[Field health: start here|Field-health-start-here]]

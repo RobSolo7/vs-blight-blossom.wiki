@@ -14,6 +14,8 @@ New here? Start with [[Field health: start here|Field-health-start-here]].
 - [[Seed strains|Seed-strains]]
 - [[How disease spreads|How-disease-spreads]]
 - [[Wet soil and waterlogging|Wet-soil-and-waterlogging]]
+- [[Growing well|Growing-well]]
+- [[Irrigation layouts|Irrigation-layouts]]
 
 ## Diseases
 
