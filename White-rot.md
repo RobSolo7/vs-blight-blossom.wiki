@@ -39,4 +39,4 @@ Many years (about 3)
 
 *Caused by Sclerotium cepivorum. Its seed-like sclerotia can survive 20 years or more in soil, waking only when onion or garlic roots grow near. It arrives on infected sets and in soil moved on tools; growers bait it out with garlic extract or onion waste (suicide germination), and flooding kills it.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

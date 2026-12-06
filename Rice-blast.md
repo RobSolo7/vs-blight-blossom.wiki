@@ -39,4 +39,4 @@ Doesn't stay in the soil
 
 *Caused by Magnaporthe oryzae. Excess nitrogen is a well-known trigger, and it's worst in upland rice that isn't flooded.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

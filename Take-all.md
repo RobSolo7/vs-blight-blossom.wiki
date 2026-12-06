@@ -45,4 +45,4 @@ About 7 months (one season)
 
 *Caused by the fungus Gaeumannomyces tritici. Oats are a non-host, and liming makes it worse: both are standard advice to wheat growers.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

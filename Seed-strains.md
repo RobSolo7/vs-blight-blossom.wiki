@@ -36,4 +36,4 @@ Strains lower the odds; they don't stop disease. Infected soil, wet weather and 
 - Hardy strains resist in many small ways at once, so diseases can't adapt to them: they never wear out. That's true of real crops too: broad resistance lasts, single-gene resistance tends to break down.
 - Rotation and mixed planting are still your main defence. Use strains as an extra layer, and spread them across more than one field.
 
-See also: [[Field health: start here|Field-health-start-here]]
+See also: [[Field health|Field-health]]

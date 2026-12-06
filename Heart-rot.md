@@ -37,4 +37,4 @@ About 1 year
 
 *Caused by Phytophthora water moulds in poorly drained soil. Growers keep pineapple soil acidic (pH 4.5 to 5.5) partly to hold it back.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

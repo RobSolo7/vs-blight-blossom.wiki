@@ -4,11 +4,12 @@
 
 Realistic crop diseases for Vintage Story. This wiki is the in-game **Crop Diseases** handbook, kept in sync with the mod automatically: every page here matches what you see in the game.
 
-New here? Start with [[Field health: start here|Field-health-start-here]].
+New here? Start with [[Getting started: start here|Getting-started-start-here]]: what to grow in your climate, and how to rotate it.
 
 ## Guides
 
-- [[Field health: start here|Field-health-start-here]]
+- [[Getting started: start here|Getting-started-start-here]]
+- [[Field health|Field-health]]
 - [[Rotation chart|Rotation-chart]]
 - [[Crop families|Crop-families]]
 - [[Seed strains|Seed-strains]]
@@ -16,6 +17,10 @@ New here? Start with [[Field health: start here|Field-health-start-here]].
 - [[Wet soil and waterlogging|Wet-soil-and-waterlogging]]
 - [[Growing well|Growing-well]]
 - [[Irrigation layouts|Irrigation-layouts]]
+- [[Farming: cool and wet|Farming-cool-and-wet]]
+- [[Farming: temperate|Farming-temperate]]
+- [[Farming: warm and dry|Farming-warm-and-dry]]
+- [[Farming: hot and humid|Farming-hot-and-humid]]
 
 ## Diseases
 

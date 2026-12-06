@@ -37,4 +37,4 @@ Doesn't stay in the soil
 
 *Caused by Phytophthora infestans, behind the Irish potato famine of the 1840s. Farmers forecast it from the weather: warm, very humid spells.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

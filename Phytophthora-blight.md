@@ -40,4 +40,4 @@ About 2 years
 
 *Caused by Phytophthora capsici, which can cause total crop loss in pumpkins and peppers.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

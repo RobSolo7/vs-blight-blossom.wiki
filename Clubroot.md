@@ -39,4 +39,4 @@ Many years (about 3)
 
 *Caused by Plasmodiophora brassicae. Its resting spores can survive in soil for up to 20 years.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

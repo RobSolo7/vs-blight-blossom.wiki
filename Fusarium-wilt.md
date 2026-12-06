@@ -38,4 +38,4 @@ Many years (about 3)
 
 *Caused by Fusarium oxysporum f. sp. lini. Farmers once needed 6 to 7 year rotations to keep flax growing.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]

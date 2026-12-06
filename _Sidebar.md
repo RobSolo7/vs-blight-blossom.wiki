@@ -4,7 +4,8 @@
 
 **Guides**
 
-- [[Field health: start here|Field-health-start-here]]
+- [[Getting started: start here|Getting-started-start-here]]
+- [[Field health|Field-health]]
 - [[Rotation chart|Rotation-chart]]
 - [[Crop families|Crop-families]]
 - [[Seed strains|Seed-strains]]
@@ -12,6 +13,10 @@
 - [[Wet soil and waterlogging|Wet-soil-and-waterlogging]]
 - [[Growing well|Growing-well]]
 - [[Irrigation layouts|Irrigation-layouts]]
+- [[Farming: cool and wet|Farming-cool-and-wet]]
+- [[Farming: temperate|Farming-temperate]]
+- [[Farming: warm and dry|Farming-warm-and-dry]]
+- [[Farming: hot and humid|Farming-hot-and-humid]]
 
 **Diseases**
 

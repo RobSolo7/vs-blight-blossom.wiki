@@ -22,7 +22,7 @@ A small background chance, like spores blowing in. Even a clean, well-rotated fi
 - **[[Waterlogged soil|Wet-soil-and-waterlogging]]:** root rots, clubroot and white mold spread much faster.
 - **Too much nitrogen:** lush growth above 75% nitrogen makes rice blast far worse.
 - **Lime:** raising pH holds back clubroot and Fusarium wilt, but makes take-all and pineapple heart rot worse.
-- **Baiting and flooding:** onions on empty farmland bait white rot out of the soil, and flooding a fallow field drowns white rot and Fusarium wilt (see [[Field health|Field-health-start-here]]).
+- **Baiting and flooding:** onions on empty farmland bait white rot out of the soil, and flooding a fallow field drowns white rot and Fusarium wilt (see [[Field health|Field-health]]).
 - **[[Seed strains|Seed-strains]]:** rare resistant seed lowers the odds.
 
 ### Once a plant is sick

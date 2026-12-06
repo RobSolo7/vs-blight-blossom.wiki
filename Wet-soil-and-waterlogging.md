@@ -52,4 +52,4 @@ If you play with Primitive Survival, its irrigation is very effective, so plan f
 - A buried **irrigation vessel** keeps the eight blocks around it fully wet all the time: they will be waterlogged. Grow wet-tolerant crops there. The next ring out is moist but not saturated, which suits sensitive crops.
 - **Furrows** keep the row right beside them at about 85-95% moisture (waterlogged) and the row two blocks away at about 60% (ideal). A good layout is furrow, wet-tolerant row, sensitive row.
 
-See also: [[How disease spreads|How-disease-spreads]] · [[Field health: start here|Field-health-start-here]]
+See also: [[How disease spreads|How-disease-spreads]] · [[Field health|Field-health]]

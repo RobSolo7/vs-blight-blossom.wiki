@@ -46,4 +46,4 @@ Many years (about 3)
 
 *Caused by Sclerotinia sclerotiorum, recorded on over 400 plant species. Its spores are shot into the air from tiny mushrooms on the soil surface.*
 
-[[Field health: start here|Field-health-start-here]]
+[[Field health|Field-health]]
