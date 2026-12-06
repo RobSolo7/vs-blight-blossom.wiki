@@ -4,16 +4,27 @@ Some diseases thrive in soggy ground. How you water a field decides which crops 
 
 ### Moisture
 
-Farmland moisture shows when you look at it. Rain raises it on open ground, and it dries by about a quarter a day. Water in the ground nearby keeps a floor under it, and two things decide how much:
+Farmland moisture shows when you look at it. Rain raises it on open ground, and it dries by about a quarter a day. Water in the ground nearby keeps a floor under it, and three things decide how much:
 
 - **How much water, and how far.** Every water block within 8 blocks adds moisture, fading slowly with distance: soil water seeps sideways for metres. Water spreading from a single block thins out in every direction, so a lone block only wets a little, while a long channel feeds a wide strip, and two channels up to 10 blocks apart water the whole field between them evenly.
 - **How high the water sits.** This is the water table, and it decides how wet that field is. Water level with the soil puts it in the root zone: about 90%, waterlogged, a rice paddy. Water one block below the soil (a sunken ditch, the way real arable land is drained): about 65%, a **moist field**. Water two blocks below: about 45%, a **drained field**, which leans on rain.
+- **What's in between.** Water seeps through earth, gravel, sand and natural rock, but not through masonry you build. A wall of cobble, stone bricks, brick or fired clay between the water and the field (one block thick is enough) holds the water in: a pond raised behind a stone retaining wall won't waterlog the field below it, and a channel lined with brick or fired clay keeps its water to itself. An earth bank lets it through, and so does the rock under a field.
 
 A watering can tops soil up by hand. Crops grow faster in moist soil, and stop below 10%.
 
 ### Saturated and waterlogged
 
 Above 80% moisture, soil is **saturated**. If it stays saturated for 3 days without a break, it becomes **waterlogged**. A single downpour won't do it; a long wet spell will, and it happens soonest beside level water, where the soil never drops below 90%. Both show in the farmland's info. As soon as it dries below the line, the count starts again.
+
+### What's under the field
+
+Soil holds about 70% water against gravity (field capacity); anything wetter drains down, and the block under the farmland decides how fast:
+
+- **Free-draining**: a layer of **gravel or sand** right under the farmland, with soil, more gravel or sand, or air below it. The coarse layer holds the soil at field capacity but sheds anything wetter, so soaked soil is back to 70% in about 12 hours and rain alone almost never waterlogs it. Real growers build golf greens the same way.
+- **Normal**: soil underneath, as most fields have. Dries by about a quarter a day.
+- **Poorly drained**: farmland straight on **stone, bricks, ceramic, metal, glass or raw clay**. Water perches on it and drains at 0.5x speed, so a wet spell waterlogs sooner.
+
+The gravel needs somewhere to drain to: on rock it does nothing (normal). And it can't beat a water table: gravel under a field beside level water still waterlogs, since that water comes in from the side. Below 70% every field dries the same. Free and poor drainage show in the farmland's info.
 
 ### What waterlogging does
 
@@ -42,7 +53,8 @@ Happy in wet ground: Grasses (spelt, rye, rice); Alliums (onion, garlic, leek); 
 - Which field for which crop, and rotations for each: [[Irrigation layouts|Irrigation-layouts]].
 - In rainy climates, a roof over sensitive beds keeps the rain off; you can water them yourself.
 - Sow sensitive seedlings once the weather warms, or keep seed beds out of the wettest spots, to dodge Damping-off.
-- If a bed is waterlogged, the fastest fix is moving the crop, not the water.
+- In a wet climate, dig the bed out two blocks deep, lay a block of gravel or sand, and put the soil back on top: the bed sheds heavy rain. Don't make fields straight on rock or a brick floor.
+- If a bed is waterlogged, the fastest fix is moving the crop, not the water. Or wall the water off: a row of stone or brick between them, at the water's level.
 - Waterlogging can help too: an empty field kept flooded for a month or two drowns white rot and Fusarium wilt in the soil.
 
 ### Primitive Survival
