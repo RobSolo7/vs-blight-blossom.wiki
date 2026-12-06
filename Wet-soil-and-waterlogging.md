@@ -47,9 +47,12 @@ Happy in wet ground: Grasses (spelt, rye, rice); Alliums (onion, garlic, leek); 
 
 ### Primitive Survival
 
-If you play with Primitive Survival, its irrigation is very effective, so plan for it:
+If you play with Primitive Survival, its irrigation is very wet, so plan for it:
 
-- A buried **irrigation vessel** keeps the eight blocks around it fully wet all the time: they will be waterlogged. Grow wet-tolerant crops there. The next ring out is moist but not saturated, which suits sensitive crops.
-- **Furrows** keep the row right beside them at about 85-95% moisture (waterlogged) and the row two blocks away at about 60% (ideal). A good layout is furrow, wet-tolerant row, sensitive row.
+- A buried **irrigation vessel** tops up the eight blocks around it to full, and they pass water on to the next ring, so about a 5x5 patch around it (all but its corners) ends up waterlogged. Grow rice or other wet-tolerant crops there.
+- A **furrow** holds water level with the soil, so it works like a level channel: it makes a paddy. A furrow 10 blocks long keeps the rows beside it at about 85% and three rows away at about 80%; one 20 blocks long waterlogs about four rows on each side. A short furrow is gentler (about 70% beside one 5 blocks long).
+- For a moist field, sink the furrow: dig a trench one block deep beside the field and lay the furrow in the bottom. It then works like any sunken ditch (about 65%, ideal for most crops). Two sunken furrows 10 blocks apart water the whole field.
+- A blocked furrow loses its water: within a few hours it stops counting, and the field beside it dries by about a quarter a day. Clear blockages to keep it wet.
+- With **Irrigation.RealisticWater** off, furrows only wet the two rows beside them (about 85%, then 60%).
 
 See also: [[How disease spreads|How-disease-spreads]] · [[Field health|Field-health]]
