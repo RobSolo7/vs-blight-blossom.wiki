@@ -24,12 +24,20 @@ Crops can catch diseases. Each disease attacks one or a few plant families, flar
 
 1. **Diagnose.** Watch for crops changing colour. Drifting spores mean a leaf disease that travels through the air; their colour hints at which. Root and soil diseases give off nothing: the plant's look is the only sign. Tiny white flies mean a virus carried by insects. Look at a crop for its name and severity; the soil line shows what's left in the ground. The first time you spot each disease, a message links to its page.
 2. **Contain.** Pull up sick plants early, before they die and seed the soil. Stop overwatering. Break up beds of the same family.
-3. **Clean the soil.** Rotate to another family and wait, lime it (see below), or dig the farmland out and start fresh soil.
+3. **Clean the soil.** Rotate to another family and wait, lime it, bait it or flood it (see below), or dig the farmland out and start fresh soil.
 4. **Prevent.** Rotate families, mix crops, keep sensitive crops out of waterlogged soil, don't over-fertilise.
 
 ### Crushed lime
 
 Right-click farmland with crushed lime to raise its pH by 0.5 (up to 8.0). At pH 7.2 and above, clubroot struggles to infect (lime stops its spores infecting but doesn't kill them, so the soil stays infected as long). Lime isn't always good: take-all and pineapple heart rot are worse on limed soil. Lime washes out over the years. Above pH 7.5, phosphorus-hungry crops grow more slowly.
+
+### Baiting white rot
+
+Right-click empty farmland (nothing planted) with an onion, or garlic, leek or shallot from other mods. [[White rot|White-rot]]'s resting spores sense an onion that isn't there, wake up and starve: each one kills about 60% of the white rot in that block. It only works when the soil suits white rot (8 to 24°C and moist); too cold, hot or dry and nothing stirs, and the onion isn't used. Real growers do the same with onion waste or garlic extract on fallow ground.
+
+### Flooding a fallow field
+
+Keep empty farmland [[waterlogged|Wet-soil-and-waterlogging]] (level water beside it for a few days) and some soil diseases drown: white rot halves every month instead of every five years, Fusarium wilt every two months. The info panel says so while it's working. Rice paddies do this anyway.
 
 ### Digging out soil
 

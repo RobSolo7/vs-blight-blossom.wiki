@@ -4,11 +4,11 @@ How long badly infected soil needs to recover before you grow the same family th
 
 **Grasses**: keep out for about 7 months (Take-all)
 
-**Brassicas**: keep out for about 5 years (Clubroot, White mold)
+**Brassicas**: keep out for about 3 years (Clubroot, White mold)
 
 **Umbellifers**: keep out for about 3 years (White mold)
 
-**Alliums**: keep out for about 17 years (White rot)
+**Alliums**: keep out for about 3 years (White rot)
 
 **Legumes**: keep out for about 3 years (White mold, Phytophthora blight)
 
@@ -18,7 +18,7 @@ How long badly infected soil needs to recover before you grow the same family th
 
 **Asters**: keep out for about 3 years (White mold)
 
-**Flax**: keep out for about 8 years (Fusarium wilt, White mold)
+**Flax**: keep out for about 3 years (Fusarium wilt, White mold)
 
 **Amaranths**: keep out for about 3 years (White mold)
 

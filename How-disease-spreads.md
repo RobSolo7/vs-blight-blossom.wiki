@@ -22,6 +22,7 @@ A small background chance, like spores blowing in. Even a clean, well-rotated fi
 - **[[Waterlogged soil|Wet-soil-and-waterlogging]]:** root rots, clubroot and white mold spread much faster.
 - **Too much nitrogen:** lush growth above 75% nitrogen makes rice blast far worse.
 - **Lime:** raising pH holds back clubroot and Fusarium wilt, but makes take-all and pineapple heart rot worse.
+- **Baiting and flooding:** onions on empty farmland bait white rot out of the soil, and flooding a fallow field drowns white rot and Fusarium wilt (see [[Field health|Field-health-start-here]]).
 - **[[Seed strains|Seed-strains]]:** rare resistant seed lowers the odds.
 
 ### Once a plant is sick
@@ -44,17 +45,17 @@ Seeds (seed from a sick plant is clean here, though in real life some diseases d
 
 [[Powdery mildew|Powdery-mildew]]: up to 3 blocks, through the air; soil: doesn't stay in the soil
 
-[[White rot|White-rot]]: 2 blocks; soil: many years (about 17)
-
 [[White mold|White-mold]]: 2 blocks; soil: many years (about 3)
 
 [[Phytophthora blight|Phytophthora-blight]]: 2 blocks; soil: about 2 years
 
 [[Take-all|Take-all]]: 1 block; soil: about 7 months (one season)
 
-[[Clubroot|Clubroot]]: 1 block; soil: many years (about 5)
+[[Clubroot|Clubroot]]: 1 block; soil: many years (about 3)
 
-[[Fusarium wilt|Fusarium-wilt]]: 1 block; soil: many years (about 8)
+[[White rot|White-rot]]: 1 block; soil: many years (about 3)
+
+[[Fusarium wilt|Fusarium-wilt]]: 1 block; soil: many years (about 3)
 
 [[Heart rot|Heart-rot]]: 1 block; soil: about 1 year
 

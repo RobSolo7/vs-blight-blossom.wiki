@@ -19,7 +19,7 @@
 
 ### Lasts in soil
 
-Many years (about 8)
+Many years (about 3)
 
 ### Symptoms
 
@@ -32,8 +32,9 @@ Many years (about 8)
 ### How to stop it
 
 1. Rotate flax away for several years.
-2. Liming helps a little.
-3. Save seed only from healthy plants.
+2. Flood the empty field for a couple of months: the fungus drowns.
+3. Liming helps a little.
+4. Save seed only from healthy plants.
 
 *Caused by Fusarium oxysporum f. sp. lini. Farmers once needed 6 to 7 year rotations to keep flax growing.*
 

@@ -21,7 +21,7 @@
 
 ### Lasts in soil
 
-Many years (about 5)
+Many years (about 3)
 
 ### Symptoms
 

@@ -6,14 +6,14 @@ Some diseases thrive in soggy ground. How you water a field decides which crops 
 
 Farmland moisture shows when you look at it. Rain raises it on open ground, and it dries by about a quarter a day. Water in the ground nearby keeps a floor under it, and two things decide how much:
 
-- **How much water, and how far.** Every water block within 4 blocks adds moisture, fading quickly with distance. Water spreading from a single block thins out in every direction, so a lone block only wets the blocks right beside it, while a long channel feeds a whole strip.
-- **How high the water sits.** This is the water table. Water level with the soil puts it in the root zone: the beds beside it reach 90% and waterlog. Water one block below the soil (a sunken ditch) is how real fields are watered and drained: about 75% beside it, 50% two blocks away, 25% three away, never soaked. Two blocks down, only a little rises to the roots (under 45%).
+- **How much water, and how far.** Every water block within 8 blocks adds moisture, fading slowly with distance: soil water seeps sideways for metres. Water spreading from a single block thins out in every direction, so a lone block only wets a little, while a long channel feeds a wide strip, and two channels up to 10 blocks apart water the whole field between them evenly.
+- **How high the water sits.** This is the water table, and it decides how wet that field is. Water level with the soil puts it in the root zone: about 90%, waterlogged, a rice paddy. Water one block below the soil (a sunken ditch, the way real arable land is drained): about 65%, a **moist field**. Water two blocks below: about 45%, a **drained field**, which leans on rain.
 
 A watering can tops soil up by hand. Crops grow faster in moist soil, and stop below 10%.
 
 ### Saturated and waterlogged
 
-Above 80% moisture, soil is **saturated**. If it stays saturated for 3 days without a break, it becomes **waterlogged**. A single downpour won't do it; a long wet spell will, and it happens soonest beside water, where the soil never drops below 75%. Both show in the farmland's info. As soon as it dries below the line, the count starts again.
+Above 80% moisture, soil is **saturated**. If it stays saturated for 3 days without a break, it becomes **waterlogged**. A single downpour won't do it; a long wet spell will, and it happens soonest beside level water, where the soil never drops below 90%. Both show in the farmland's info. As soon as it dries below the line, the count starts again.
 
 ### What waterlogging does
 
@@ -37,12 +37,13 @@ Happy in wet ground: Grasses (spelt, rye, rice); Alliums (onion, garlic, leek); 
 
 ### Designing a farm around it
 
-- Plant the rows next to water with crops that don't mind it, and keep sensitive crops two or more blocks back, where the soil is moist but not saturated.
-- Dig channels a block deeper than the field, so the water sits below the soil: the beds stay moist but drain. Keep level water for rice paddies.
-- Ready-made layouts for a 10x10 field: [[Irrigation layouts|Irrigation-layouts]].
+- Pick the field for the crops: run channels along both sides, 10 blocks apart, one block deep for a moist field, two blocks deep for a drained one, level for rice. For a bigger field, repeat: channel, 10 rows, channel, 10 rows. Run the channels a few blocks past the ends, or the corners come out drier.
+- Everything in a rotation shares the same ground, so rotate crops that suit the same field.
+- Which field for which crop, and rotations for each: [[Irrigation layouts|Irrigation-layouts]].
 - In rainy climates, a roof over sensitive beds keeps the rain off; you can water them yourself.
 - Sow sensitive seedlings once the weather warms, or keep seed beds out of the wettest spots, to dodge Damping-off.
 - If a bed is waterlogged, the fastest fix is moving the crop, not the water.
+- Waterlogging can help too: an empty field kept flooded for a month or two drowns white rot and Fusarium wilt in the soil.
 
 ### Primitive Survival
 
